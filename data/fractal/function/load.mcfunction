@@ -2,6 +2,8 @@ scoreboard objectives add real dummy "real"
 scoreboard objectives add imag dummy "imag"
 scoreboard objectives add int dummy "int"
 
+scoreboard objectives add lobby trigger "lobby"
+
 scoreboard players set 4 int 4
 scoreboard players set -1 int -1
 scoreboard players set x int 0

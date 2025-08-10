@@ -1,0 +1,2 @@
+$execute if block ~$(x) ~$(y) ~$(z) minecraft:stone run data modify storage fractal:map $(x)_$(y)_$(z) set value 1
+$execute unless block ~$(x) ~$(y) ~$(z) minecraft:stone run data modify storage fractal:map $(x)_$(y)_$(z) set value 0

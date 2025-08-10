@@ -1,0 +1,1 @@
+return run scoreboard players enable @a lobby

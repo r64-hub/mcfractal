@@ -1,0 +1,1 @@
+$clone ~ ~ ~ ~$(sizex) ~$(sizey) ~$(sizez) ~$(offsetx) ~$(offsety) ~$(offsetz)

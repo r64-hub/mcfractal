@@ -1,3 +1,5 @@
+scoreboard players reset @s lobby
+
 #cubic buttons in world
 summon interaction ~1 ~ ~5 {CustomName:"render as mandelbrot",Tags:["fractal","render_mandelbrot"],height:2,width:2,response:1}
 scoreboard players set @e[type=interaction,tag=fractal,distance=..6] int 99

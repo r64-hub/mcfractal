@@ -1,1 +1,1 @@
-$clone ~ ~ ~ ~$(sizex) ~$(sizey) ~$(sizez) ~$(offsetx) ~$(offsety) ~$(offsetz)
+$clone ~ ~ ~ ~$(sizex) ~$(sizey) ~$(sizez) ~$(offsetx) ~$(offsety) ~$(offsetz) replace force

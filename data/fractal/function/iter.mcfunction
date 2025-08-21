@@ -1,25 +1,7 @@
 scoreboard players operation oldz real = z real
 scoreboard players operation oldz imag = z imag
 
-#z^p + z^q + c
-scoreboard players operation x real = z real
-scoreboard players operation x imag = z imag
-scoreboard players operation power int = p int
-function fractal:pwr
-scoreboard players operation a real = z real
-scoreboard players operation a imag = z imag
-
-scoreboard players operation x real = oldz real
-scoreboard players operation x imag = oldz imag
-scoreboard players operation z real = oldz real
-scoreboard players operation z imag = oldz imag
-scoreboard players operation power int = q int
-function fractal:pwr
-scoreboard players operation z real += a real
-scoreboard players operation z imag += a imag
-
-scoreboard players operation z real += c real
-scoreboard players operation z imag += c imag
+function fractal:equations/mandelbrot
 
 #escapes if |delta z|^2 is too large or too small
 scoreboard players operation vel real = z real

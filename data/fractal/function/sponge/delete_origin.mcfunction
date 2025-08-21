@@ -1,0 +1,1 @@
+$fill ~ ~ ~ ~$(sizex) ~$(sizey) ~$(sizez) air

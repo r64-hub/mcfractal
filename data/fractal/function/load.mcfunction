@@ -27,7 +27,4 @@ scoreboard players operation stall real /= stallratio real
 
 gamerule maxCommandChainLength 2000000000
 
-scoreboard players set p int 2
-scoreboard players set q int 3
-
 scoreboard objectives add chatclick trigger "chatclick"

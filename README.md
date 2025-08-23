@@ -46,8 +46,19 @@ To import a new fractal's `.mcfunction` file (such as `f_cczcpaczcp.mcfunction`)
 ### 3D Fractals
 1. Type `/trigger lobby set 2`
 2. Use the command blocks to set the build size (2 or 3 recommended)
-3. Place stone blocks to create your pattern
+3. Place stone blocks to create your pattern (see screenshot below)
 4. Press the render button
+
+![clone platform](images/clone_platform.png "clone platform")
+
+#### Examples
+##### Perpendicular Burning Ship
+![Perpendicular Burning Ship](images/perpendicular_ship.png "Perpendicular Burning Ship")
+
+##### Menger Sponge
+![Menger Sponge](images/sponge.png "Menger Sponge")
+
+![Menger Sponge](images/sponge_diagonal.png "Menger Sponge")
 
 ## Project Information
 

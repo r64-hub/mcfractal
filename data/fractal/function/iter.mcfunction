@@ -1,7 +1,7 @@
 scoreboard players operation oldz real = z real
 scoreboard players operation oldz imag = z imag
 
-function fractal:equations/mandelbrot
+$function fractal:equations/$(equation)
 
 #escapes if |delta z|^2 is too large or too small
 scoreboard players operation vel real = z real

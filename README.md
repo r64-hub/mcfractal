@@ -40,8 +40,11 @@ The implementation works around several Minecraft limitations:
 
 To import a new fractal's `.mcfunction` file (such as `f_cczcpaczcp.mcfunction`):
 1. Place the `.mcfunction` file in the `datapacks/fractal/data/fractal/functions/` directory
-2. Select the fractal by typing `/function equation_set {file="f_cczcpaczcp"}` or the name of your fractal
-3. Reload the world with `/reload` to make the new fractal available
+2. Reload the world with `/reload` to make the new fractal available
+3. Select the fractal by typing `/function equation_set {file="f_cczcpaczcp"}` or the name of your fractal
+4. Right click the big red button
+
+Change type of mandelbrot and render it like [here](videos/MCmandelbrots.mkv)...
 
 ### 3D Fractals
 1. Type `/trigger lobby set 2`
@@ -50,6 +53,8 @@ To import a new fractal's `.mcfunction` file (such as `f_cczcpaczcp.mcfunction`)
 4. Press the render button
 
 ![clone platform](images/clone_platform.png "clone platform")
+
+Recording of the procedure can be found [here](videos/MCclonebased.mp4).
 
 #### Examples
 ##### Perpendicular Burning Ship
